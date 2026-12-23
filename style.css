@@ -700,19 +700,6 @@ mark.ph{background:rgba(255,233,90,.16);color:var(--perimetro);border:1px dashed
 /* v8 · revisão: legendas menores nos mapas do celular */
 @media (max-width:479px){.mapa-card .vis-leg{left:6px;bottom:6px;right:auto;max-width:calc(100% - 12px);padding:3px 7px;border-radius:7px;font-size:.66rem;line-height:1.25}}
 @media (max-width:359px){.atalho,.amb-tile{padding-left:12px;padding-right:12px}.atalho b,.amb-tile b{font-size:.84rem;overflow-wrap:anywhere}}
-/* v9 · fotos de campo da agrimensura */
-.campo-agri{margin-top:44px}
-.campo-tit{display:flex;align-items:center;gap:10px;font-size:1rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin:0 0 14px;color:var(--verde-claro)}
-.campo-tit .i{width:20px;height:20px}
-.campo-tira{list-style:none;scroll-padding-inline:var(--gutter);margin:0 calc(-1*var(--gutter));padding:2px var(--gutter) 12px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
-.campo-tira li{flex:0 0 62%;scroll-snap-align:start}
-.campo-foto{position:relative;display:block;width:100%;padding:0;border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;background:#0b1236;aspect-ratio:3/4;cursor:zoom-in}
-.campo-foto picture,.campo-foto img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.campo-foto:hover img,.campo-foto:focus-visible img{transform:scale(1.04)}
-.campo-leg{position:absolute;left:8px;right:8px;bottom:8px;padding:6px 10px;border-radius:10px;background:rgba(5,8,31,.74);color:#fff;font-size:.76rem;line-height:1.3;text-align:left}
-@media (min-width:640px){.campo-tira li{flex-basis:31%}}
-@media (min-width:1024px){.campo-tira{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;margin-inline:0;padding-inline:0}.campo-tira li{flex:auto}}
-@media (prefers-reduced-motion:reduce){.campo-foto img{transition:none}}
 /* v10 · crédito do desenvolvedor */
 .dev-cred{display:flex;align-items:center;gap:16px;margin:28px 0 6px;padding:16px 20px;border:1px solid rgba(125,219,92,.35);border-radius:var(--raio-p);background:linear-gradient(135deg,rgba(125,219,92,.10),rgba(255,255,255,.03))}
 .dev-ico{flex:0 0 48px;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid var(--verde);color:var(--verde-claro);font:800 .95rem/1 ui-monospace,Consolas,monospace;background:rgba(125,219,92,.08)}
@@ -720,3 +707,55 @@ mark.ph{background:rgba(255,233,90,.16);color:var(--perimetro);border:1px dashed
 .dev-cred small{font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--verde-claro)}
 .dev-cred strong{font-size:1.02rem;color:#fff}
 .dev-cred span{font-size:.86rem;color:rgba(255,255,255,.72)}
+/* v11 · agrimensura como vitrine de venda */
+.secao--agri{padding-top:0}
+.agri-banner{position:relative;min-height:clamp(560px,86vh,780px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;margin-bottom:64px}
+.agri-banner-foto,.agri-banner-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;z-index:-2}
+.agri-banner:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,8,31,.55) 0%,rgba(5,8,31,.05) 30%,rgba(5,8,31,.35) 55%,rgba(5,8,31,.92) 82%,var(--bg-0) 100%)}
+.agri-banner-txt{width:100%;padding-bottom:44px}
+.agri-banner-txt .lead{color:#E6E9F8;max-width:58ch;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+.agri-banner .titulo{text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.prova{list-style:none;display:grid;gap:10px;margin:26px 0 0;padding:0;max-width:860px}
+.prova li{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:var(--raio-p);background:rgba(5,8,31,.55);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.prova .i{width:26px;height:26px;color:var(--verde-claro);flex:0 0 26px}
+.prova span{display:flex;flex-direction:column;font-size:.86rem;color:var(--txt-2);line-height:1.3}
+.prova b{color:#fff;font-size:.98rem}
+.agri-banner .botoes{margin-top:24px}
+@media (min-width:720px){.prova{grid-template-columns:repeat(3,1fr)}}
+.agri-sub{font-size:1.05rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--verde-claro)}
+.agri-sub+.agri-lista{margin-top:16px}
+.vitrines{display:grid;gap:clamp(48px,7vw,88px);margin-top:clamp(64px,8vw,104px)}
+.vitrine{display:grid;gap:22px;align-items:center}
+.vitrine-foto{position:relative;border-radius:var(--raio-g);overflow:hidden;aspect-ratio:16/10;border:1px solid var(--linha);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.vitrine-foto picture,.vitrine-foto img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.vitrine:hover .vitrine-foto img{transform:scale(1.04)}
+.vitrine-kick{font-size:.78rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--verde-claro)}
+.vitrine h3{font-family:var(--f-display);font-weight:900;text-transform:uppercase;line-height:1.02;letter-spacing:-.01em;font-size:clamp(1.45rem,4.6vw,2.3rem);margin-top:10px}
+.vitrine h3 .vd{color:var(--verde)}
+.vitrine-txt>p:not(.vitrine-kick){color:var(--txt-2);line-height:1.6;margin-top:14px;font-size:1.02rem}
+.vitrine-lista{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.vitrine-lista li{display:flex;gap:10px;align-items:flex-start;line-height:1.4}
+.vitrine-lista .i{width:20px;height:20px;color:var(--verde);flex:0 0 20px;margin-top:2px}
+.vitrine .botoes{margin-top:24px}
+@media (min-width:900px){
+  .vitrine{grid-template-columns:1.15fr 1fr;gap:clamp(32px,5vw,64px)}
+  .vitrine--inv .vitrine-foto{order:2}
+}
+.agri-cta{position:relative;margin-top:clamp(64px,8vw,104px);border-radius:var(--raio-g);overflow:hidden;isolation:isolate;min-height:360px;display:flex;align-items:center;border:1px solid var(--linha)}
+.agri-cta-foto,.agri-cta-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.agri-cta:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,8,31,.92) 0%,rgba(5,8,31,.7) 45%,rgba(5,8,31,.15) 100%)}
+.agri-cta-txt{padding:clamp(28px,5vw,56px);max-width:620px}
+.agri-cta h3{font-family:var(--f-display);font-weight:900;text-transform:uppercase;line-height:1.02;font-size:clamp(1.4rem,4.4vw,2.2rem)}
+.agri-cta h3 .vd{color:var(--verde);display:block}
+.agri-cta p{color:var(--txt-2);margin:14px 0 22px;line-height:1.55}
+@media (max-width:639px){.agri-cta:after{background:linear-gradient(180deg,rgba(5,8,31,.45) 0%,rgba(5,8,31,.92) 70%)}.agri-cta{align-items:flex-end;min-height:420px}}
+@media (prefers-reduced-motion:reduce){.vitrine-foto img{transition:none}}
+@media (max-width:719px){
+  .agri-banner{display:block;min-height:0;margin-bottom:48px}
+  .agri-banner-foto{position:relative;display:block;aspect-ratio:4/3;width:100%;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+  .agri-banner-foto img{position:absolute;inset:0;object-position:60% 62%;z-index:0}
+  .agri-banner:after{display:none}
+  .agri-banner-txt{position:relative;z-index:1;margin-top:-56px;padding-bottom:8px}
+}
+.atu .uf--mt{color:rgba(255,233,90,.10)}
+.atu .uf--mg{color:rgba(255,181,71,.12)}
