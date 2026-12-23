@@ -292,10 +292,10 @@
       "slug": "car-cadastro-ambiental-rural",
       "grupo": "ambiental",
       "icone": "folha",
-      "titulo": "CAR (Cadastro Ambiental Rural) em Goiás e no Tocantins",
-      "titulo_curto": "CAR (GO e TO)",
-      "resumo": "Em todo Goiás e CAR completo no Tocantins (Naturatins): inscrição, retificação, análise e resposta a pendências.",
-      "o_que_e": "O CAR é o registro eletrônico obrigatório de todos os imóveis rurais, com o mapa de APP, Reserva Legal, vegetação nativa e áreas consolidadas. Ele é declaratório: um CAR mal feito gera pendências na análise do órgão estadual, problemas no ITR e travas no crédito rural. Atendemos todo o estado de Goiás, com a SEMAD, e fazemos o CAR completo no Tocantins, do levantamento à análise, com protocolo e acompanhamento direto no Naturatins.",
+      "titulo": "CAR (Cadastro Ambiental Rural) em GO, TO, MT e MG",
+      "titulo_curto": "CAR (GO, TO, MT e MG)",
+      "resumo": "CAR completo em Goiás, Tocantins, Mato Grosso e Minas Gerais: inscrição, retificação, análise e resposta a pendências.",
+      "o_que_e": "O CAR é o registro eletrônico obrigatório de todos os imóveis rurais, com o mapa de APP, Reserva Legal, vegetação nativa e áreas consolidadas. Ele é declaratório: um CAR mal feito gera pendências na análise do órgão estadual, problemas no ITR e travas no crédito rural. Fazemos o CAR completo em quatro estados, do levantamento à análise, com acompanhamento no órgão de cada um: SEMAD em Goiás, Naturatins no Tocantins, SEMA em Mato Grosso (sistema SIMCAR) e IEF em Minas Gerais.",
       "quando_exigido": [
         "Obrigatório para todo imóvel rural (Lei 12.651/2012, art. 29).",
         "Condição para crédito agrícola (Lei 12.651/2012, art. 78-A).",
@@ -317,7 +317,7 @@
       "normas": [
         "Lei 12.651/2012 (Código Florestal)",
         "Decreto 7.830/2012",
-        "Órgãos estaduais: SEMAD (GO) e Naturatins (TO)"
+        "Órgãos estaduais: SEMAD (GO), Naturatins (TO), SEMA (MT) e IEF (MG)"
       ]
     },
     {
